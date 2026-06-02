@@ -1,0 +1,27 @@
+# 忽略会话数据（含聊天记录，勿上传）
+sessions/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 环境变量（绝对不能上传！）
+.env
+*.env
+
+# Streamlit secrets（本地调试用，不上传）
+.streamlit/secrets.toml
